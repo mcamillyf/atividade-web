@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre Mim</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1a001f, #4b0082);
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background-color: #2a003f;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(186, 85, 211, 0.7);
+        }
+
+        img {
+            width: 180px;
+            border-radius: 50%;
+            border: 4px solid #d8a7ff;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #d8a7ff;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .hobbies {
+            margin-top: 20px;
+        }
+
+        .hobbies span {
+            display: inline-block;
+            background: #8000ff;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+
+            <img src="foto.jpg" alt="Minha foto">
+
+            <h1>Maria Camilly 💜</h1>
+
+            <p>
+                Oii! Meu nome é Maria Camilly, tenho 16 anos e atualmente moro em Parnamirim, 
+                mas nasci no interior. Sou uma pessoa que ama aproveitar a vida e viver bons momentos.
+            </p>
+
+            <p>
+                Eu amo comer, dançar, passar tempo com meu namorado, cozinhar e viajar. 
+                Pra mim, as melhores coisas são as simples, mas cheias de significado.
+            </p>
+
+            <div class="hobbies">
+                <span>🍕 Comer</span>
+                <span>💃 Dançar</span>
+                <span>💜 ver vovo</span>
+                <span>👩‍🍳 Cozinhar</span>
+                <span>✈️ Viajar</span>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
